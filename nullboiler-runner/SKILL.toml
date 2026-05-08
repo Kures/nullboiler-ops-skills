@@ -1,0 +1,8 @@
+name = "nullboiler-runner"
+version = "0.1.0"
+description = "Reference for submitting workflows to a NullBoiler orchestrator and reading results — POST /runs, polling, idempotency, drain mode, common errors."
+author = "Kures"
+always = false
+
+requires_bins = ["curl"]
+requires_env = []

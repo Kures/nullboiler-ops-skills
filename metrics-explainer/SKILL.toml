@@ -1,0 +1,8 @@
+name = "metrics-explainer"
+version = "0.1.0"
+description = "Translate NullBoiler /metrics exposition into a 4-line operational verdict (traffic, throughput, dispatch reliability, worker liveness) with a bottom-line and drill-down pointer."
+author = "Kures"
+always = false
+
+requires_bins = ["curl"]
+requires_env = []

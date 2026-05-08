@@ -1,0 +1,8 @@
+name = "gap3-checker"
+version = "0.1.0"
+description = "Probe a NullBoiler worker URL and classify it as compatible, async-only (Gap 3), unauthenticated, or unreachable, with the exact root cause."
+author = "Kures"
+always = false
+
+requires_bins = ["curl"]
+requires_env = []
